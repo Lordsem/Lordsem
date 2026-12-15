@@ -87,6 +87,16 @@ Unter anderem habe ich ein ausgedientes Android-Smartphone mithilfe von Bitfocus
 
 ---
 
+## 🤖 KI als Werkzeug
+
+Bei meinen Projekten nutze ich unter anderem ChatGPT als kreative und technische Unterstützung – von der Ideenfindung über die Gestaltung bis hin zur Programmierung und Fehlersuche.
+
+Dabei möchte ich bestehende Lösungen verstehen, Neues dazulernen und eigene Ideen verwirklichen.
+
+Die Kombination aus eigener Kreativität, technischer Neugier und den Möglichkeiten künstlicher Intelligenz eröffnet mir dabei ganz neue Wege.
+
+---
+
 ## 💻 Technologien & Werkzeuge
 
 ### 🐧 Betriebssysteme
